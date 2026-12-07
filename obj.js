@@ -1,18 +1,30 @@
-class toyotaCar {
-    constructor(brand, milage){
-        console.log("ceating new object");
-        this.brand = brand;
-        this.milage =  milage;
+class person {
+    constructor(){
+        this.species = "homo sapiens"
+    }
+    
+    eat () {
+        console.log("eat");
     }
 
-    start (){
-        console.log("star");
+    sleep (){
+        console.log("sleep");
     }
 
-    stop (){
-        console.log("stop");
+    work () {
+        confirm.log("do nothing");
     }
 }
 
-let fortuner = new toyotaCar("Fortuner", 10);
-let lexus = new toyotaCar("Lexus", 14);
+class engineer extends person {
+    work (){
+        console.log("solve problem, build something");
+    }
+}
+class doctor extends person {
+    work (){
+        console.log("give treatment");
+    }
+}
+
+let tamim = new engineer();
