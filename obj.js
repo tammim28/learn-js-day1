@@ -1,23 +1,18 @@
-const employee = {
-    calTax (){
-        console.log("tax rate is 10%");
-    },
-};
+class toyotaCar {
+    constructor(brand, milage){
+        console.log("ceating new object");
+        this.brand = brand;
+        this.milage =  milage;
+    }
 
-const karanArjun = {
-    salary : 50000,
-};
-const karanArjun1 = {
-    salary : 50000,
-};
-const karanArjun2 = {
-    salary : 50000,
-};
-const karanArjun3 = {
-    salary : 50000,
-};
+    start (){
+        console.log("star");
+    }
 
-karanArjun.__proto__ = employee;
-karanArjun1.__proto__ = employee;
-karanArjun2.__proto__ = employee;
-karanArjun3.__proto__ = employee;
+    stop (){
+        console.log("stop");
+    }
+}
+
+let fortuner = new toyotaCar("Fortuner", 10);
+let lexus = new toyotaCar("Lexus", 14);
