@@ -1,30 +1,30 @@
-class person {
-    constructor(){
-        this.species = "homo sapiens"
-    }
-    
-    eat () {
-        console.log("eat");
-    }
+// class person {
+//   constructor() {
+//     this.species = "homo sapiens";
+//   }
 
-    sleep (){
-        console.log("sleep");
-    }
+//   eat() {
+//     console.log("eat");
+//   }
 
-    work () {
-        confirm.log("do nothing");
-    }
-}
+//   sleep() {
+//     console.log("sleep");
+//   }
 
-class engineer extends person {
-    work (){
-        console.log("solve problem, build something");
-    }
-}
-class doctor extends person {
-    work (){
-        console.log("give treatment");
-    }
-}
+//   work() {
+//     confirm.log("do nothing");
+//   }
+// }
 
-let tamim = new engineer();
+// class engineer extends person {
+//   work() {
+//     console.log("solve problem, build something");
+//   }
+// }
+// class doctor extends person {
+//   work() {
+//     console.log("give treatment");
+//   }
+// }
+
+// let tamim = new engineer();
