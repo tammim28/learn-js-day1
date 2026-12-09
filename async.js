@@ -1,21 +1,3 @@
-function api () {
-  return new Promise((resolve, reject) =>{
-    setTimeout(() =>{
-      console.log("weather api...");
-      resolve(200);
-    }, 2000);
-  });
-}
-
-async function getWeatherData () {
-  await api(); 
-  await api();
-}
-
-
-
-
-
 
 function getData(dataId) {
   return new Promise((resolve, reject) => {
@@ -25,6 +7,20 @@ function getData(dataId) {
     }, 2000);
   });
 }
+
+async function getAllData () {
+  await getData(1);
+  await getData(2);
+  await getData(3);
+}
+
+// IIFE
+(async function () {
+  await getData(1);
+  await getData(2);
+  await getData(3);
+})();
+
 
 // promise chaining
 // getData(1)
